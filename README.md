@@ -1,6 +1,6 @@
 # canada-place-names-dataset
 
-A dataset of 8,494 Canadian place names with French and Indigenous characters, provinces, coordinates, and Indigenous identification. Includes a full metadata file for mapping, light GIS, and data enrichment/joins, plus a lightweight list for autocomplete and location-based UI tools. CC-BY licensed.
+A dataset of 8,492 Canadian place names with French and Indigenous characters, provinces, coordinates, and Indigenous identification. Includes a full metadata file for mapping, light GIS, and data enrichment/joins, plus a lightweight list for autocomplete and location-based UI tools. CC-BY licensed.
 
 # Why This Dataset Was Built
 
@@ -47,9 +47,9 @@ These are optimized for front end web use such as autocomplete fields, search ba
 
 This dataset includes three tiers:
 
-- **Full List (8,494 places)**: Every community, including hamlets, villages, Indigenous communities, and seasonal settlements.
-- **Shortlist (3,736 places)**: Medium sized towns, major Indigenous and municipal centres, regional hubs, and popular destinations.
-- **Microlist (2,129 places)**: Only places that receive a distinct census population value, used as a proxy for national relevance.
+- **Full List (8,492 places)**: Every community, including hamlets, villages, Indigenous communities, and seasonal settlements.
+- **Shortlist (3,734 places)**: Medium sized towns, major Indigenous and municipal centres, regional hubs, and popular destinations.
+- **Microlist (2,127 places)**: Only places that receive a distinct census population value, used as a proxy for national relevance.
 
 Across all tiers, Indigenous communities are always included. This dataset uses a hybrid Indigenous identification model:
 

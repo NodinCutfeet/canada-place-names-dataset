@@ -39466,13 +39466,6 @@
     "indigenous": true
   },
   {
-    "name": "Isachsen",
-    "province": "NU",
-    "latitude": 78.7833,
-    "longitude": -103.5,
-    "indigenous": true
-  },
-  {
     "name": "Kimmirut",
     "province": "NU",
     "latitude": 62.8467,
@@ -58651,13 +58644,6 @@
     "latitude": 48.3419,
     "longitude": -68.2911,
     "indigenous": false
-  },
-  {
-    "name": "Killiniq",
-    "province": "QC",
-    "latitude": 60.0873,
-    "longitude": -64.9434,
-    "indigenous": true
   },
   {
     "name": "Escuminac",

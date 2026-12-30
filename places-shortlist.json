@@ -15715,13 +15715,6 @@
     "indigenous": true
   },
   {
-    "name": "Isachsen",
-    "province": "NU",
-    "latitude": 78.7833,
-    "longitude": -103.5,
-    "indigenous": true
-  },
-  {
     "name": "Kimmirut",
     "province": "NU",
     "latitude": 62.8467,
@@ -26030,13 +26023,6 @@
     "province": "QC",
     "latitude": 55.1011,
     "longitude": -66.8437,
-    "indigenous": true
-  },
-  {
-    "name": "Killiniq",
-    "province": "QC",
-    "latitude": 60.0873,
-    "longitude": -64.9434,
     "indigenous": true
   },
   {

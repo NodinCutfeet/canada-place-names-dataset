@@ -50742,15 +50742,6 @@ const MASTER_DATA = [
     "microListed": true
   },
   {
-    "name": "Isachsen",
-    "province": "NU",
-    "latitude": 78.7833,
-    "longitude": -103.5000,
-    "Indigenous": true,
-    "shortListed": true,
-    "microListed": true
-  },
-  {
     "name": "Kimmirut",
     "province": "NU",
     "latitude": 62.8467,
@@ -75409,15 +75400,6 @@ const MASTER_DATA = [
     "Indigenous": false,
     "shortListed": false,
     "microListed": false
-  },
-  {
-    "name": "Killiniq",
-    "province": "QC",
-    "latitude": 60.0873,
-    "longitude": -64.9434,
-    "Indigenous": true,
-    "shortListed": true,
-    "microListed": true
   },
   {
     "name": "Escuminac",
