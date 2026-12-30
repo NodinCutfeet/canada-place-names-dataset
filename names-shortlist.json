@@ -369,9 +369,6 @@
     "Youngstown"
   ],
   "BC": [
-    "?Akisq'nuk First Nation",
-    "?aqam",
-    "?Esdilagh First Nation",
     "100 Mile House",
     "108 Mile House",
     "108 Mile Ranch",
@@ -811,7 +808,10 @@
     "Yale First Nation",
     "Yekooche First Nation",
     "Youbou",
-    "Zeballos"
+    "Zeballos",
+    "ʔAkisq̓nuk First Nation",
+    "ʔaq̓am",
+    "ʔEsdilagh First Nation"
   ],
   "MB": [
     "Alexander",
@@ -1607,7 +1607,6 @@
     "Baker Lake",
     "Bathurst Inlet",
     "Cambridge Bay (Iqaluktuuttiaq)",
-    "Cape Dorset",
     "Chesterfield Inlet",
     "Clyde River",
     "Coral Harbour",
@@ -1615,8 +1614,8 @@
     "Grise Fiord",
     "Igloolik",
     "Iqaluit",
-    "Isachsen",
     "Kimmirut",
+    "Kinngait (Cape Dorset)",
     "Kugaaruk",
     "Kugluktuk",
     "Pangnirtung",
@@ -2735,7 +2734,6 @@
     "Kazabazua",
     "Kebaowek",
     "Kiggaluk",
-    "Killiniq",
     "Kingsbury",
     "Kingsey Falls",
     "Kipawa",

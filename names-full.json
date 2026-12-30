@@ -677,9 +677,6 @@
     "Zama City"
   ],
   "BC": [
-    "?Akisq'nuk First Nation",
-    "?aqam",
-    "?Esdilagh First Nation",
     "100 Mile House",
     "108 Mile House",
     "108 Mile Ranch",
@@ -1725,7 +1722,10 @@
     "Yreka",
     "Yuquot",
     "Zamora",
-    "Zeballos"
+    "Zeballos",
+    "ʔAkisq̓nuk First Nation",
+    "ʔaq̓am",
+    "ʔEsdilagh First Nation"
   ],
   "MB": [
     "Albert Beach",
@@ -4271,7 +4271,6 @@
     "Baker Lake",
     "Bathurst Inlet",
     "Cambridge Bay (Iqaluktuuttiaq)",
-    "Cape Dorset",
     "Chesterfield Inlet",
     "Clyde River",
     "Coral Harbour",
@@ -4279,8 +4278,8 @@
     "Grise Fiord",
     "Igloolik",
     "Iqaluit",
-    "Isachsen",
     "Kimmirut",
+    "Kinngait (Cape Dorset)",
     "Kugaaruk",
     "Kugluktuk",
     "Pangnirtung",
@@ -6455,7 +6454,6 @@
     "Kegaska",
     "Kiamika",
     "Kiggaluk",
-    "Killiniq",
     "Kilmar",
     "Kilroy Crescent",
     "Kingsbury",
