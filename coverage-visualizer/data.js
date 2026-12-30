@@ -1197,7 +1197,7 @@ const MASTER_DATA = [
     "microListed": true
   },
   {
-    "name": "?Akisq'nuk First Nation",
+    "name": "ʔAkisq̓nuk First Nation",
     "province": "BC",
     "latitude": 50.4113,
     "longitude": -115.9082,
@@ -1602,7 +1602,7 @@ const MASTER_DATA = [
     "microListed": true
   },
   {
-    "name": "?Esdilagh First Nation",
+    "name": "ʔEsdilagh First Nation",
     "province": "BC",
     "latitude": 52.5628,
     "longitude": -122.4968,
@@ -5094,7 +5094,7 @@ const MASTER_DATA = [
     "microListed": true
   },
   {
-    "name": "?aqam",
+    "name": "ʔaq̓am",
     "province": "BC",
     "latitude": 49.5835,
     "longitude": -115.7545,
@@ -31806,7 +31806,7 @@ const MASTER_DATA = [
     "microListed": false
   },
   {
-    "name": "Cape Dorset",
+    "name": "Kinngait (Cape Dorset)",
     "province": "NU",
     "latitude": 64.2273,
     "longitude": -76.5458,
